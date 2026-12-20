@@ -1,0 +1,17 @@
+{
+  "name": "zoriana-karta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "lunar-javascript": "^1.7.9"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  }
+}
